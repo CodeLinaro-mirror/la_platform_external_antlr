@@ -5,11 +5,12 @@ third_party {
     type: HOMEPAGE
     value: "https://github.com/antlr/antlr3"
   }
-  url {
-    type: ARCHIVE
-    value: "https://github.com/antlr/antlr3/archive/3.5.3.zip"
+  identifier {
+    type: "Git"
+    value: "https://github.com/antlr/antlr3.git"
+    version: "0519032bb167b37f206968d9037753ad655a2623"
+    closest_version: "3.5.3"
   }
-  version: "3.5.3"
   license_type: NOTICE
   last_upgrade_date {
     year: 2022
